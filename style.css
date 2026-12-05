@@ -42,11 +42,11 @@ img {
 .button {
   font-size: 1.3em;
   display: block;
-  width: 25%;
+  width: 20%;
   height: 50px;
   line-height: 50px;
   color: rgb(0, 0, 0);
-  margin: 0px auto 2px 0%;
+  margin: 15px auto 2px 0%;
   text-align: center;
   text-decoration: none;
   box-sizing: border-box;
