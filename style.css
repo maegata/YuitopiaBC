@@ -1,14 +1,15 @@
 #topphoto {
-  width: 700px; 
+  width: 560px; 
   max-width: 700px;
   margin: 15px 0% 15px auto;
   margin-left: auto;
 }
 
 #topphoto img {
-  width: 80%;    
+  width: 100%;    
   height: auto;
   margin: 15px 0% 15px auto;
+  display: block
 }
 .headerphoto {
   width: 300px;
@@ -19,7 +20,7 @@
 }
 body {
   background-image: url("photofolder/p3.png");
-  margin: auto 15%
+  margin: auto 15%;
 }
 * {
    margin: 0;
