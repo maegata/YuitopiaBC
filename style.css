@@ -17,7 +17,7 @@
 }
 body {
   background-image: url("photofolder/p3.png");
-  margin: 15%
+  margin: auto 15%
 }
 * {
    margin: 0;
