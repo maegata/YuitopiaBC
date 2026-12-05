@@ -57,6 +57,7 @@ img {
   width: 70%;
   margin-top: 0.5em;
   margin-bottom: 0.5em;
+  margin: 0 auto;
   height: 26px;
   overflow: hidden;
   background-image: url("top_indexBg_1Aa.png");
