@@ -125,3 +125,52 @@ img {
 .table-contents {
     background-color: transparent;
 }
+.table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.table-scroll:focus-visible {
+  outline: 2px solid #668ad8;
+  outline-offset: -2px;
+}
+
+.fruit-table {
+  box-sizing: border-box;
+  border-collapse: separate;
+  border-spacing: 2px;
+  border: 1px solid gray;
+  color: black;
+  background-color: white;
+  font-family: Arial, "Hiragino Sans", Meiryo, sans-serif;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.fruit-table caption {
+  margin-bottom: 6px;
+  color: black;
+  font-weight: normal;
+  text-align: left;
+}
+
+.fruit-table th,
+.fruit-table td {
+  border: 1px solid gray;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.fruit-table th {
+  padding: 1px;
+  color: inherit;
+  background-color: transparent;
+  font-weight: bold;
+  text-align: center;
+}
+
+.fruit-table td {
+  padding: 1px;
+  color: inherit;
+  text-align: left;
+}
