@@ -135,7 +135,7 @@ img {
   outline-offset: -2px;
 }
 
-.fruit-table {
+.syuutenhyou {
   box-sizing: border-box;
   border-collapse: separate;
   border-spacing: 2px;
@@ -147,21 +147,21 @@ img {
   line-height: 1.4;
 }
 
-.fruit-table caption {
+.syutenhyou caption {
   margin-bottom: 6px;
   color: black;
   font-weight: normal;
   text-align: left;
 }
 
-.fruit-table th,
+.syuutenhyou th,
 .fruit-table td {
   border: 1px solid gray;
   vertical-align: middle;
   white-space: nowrap;
 }
 
-.fruit-table th {
+.syuutenhyou th {
   padding: 1px;
   color: inherit;
   background-color: transparent;
@@ -169,7 +169,7 @@ img {
   text-align: center;
 }
 
-.fruit-table td {
+.syuutenhyou td {
   padding: 1px;
   color: inherit;
   text-align: left;
