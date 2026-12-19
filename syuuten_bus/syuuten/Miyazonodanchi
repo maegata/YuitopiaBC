@@ -1,1 +1,17 @@
-
+<html>
+<head>
+  <title>宮園団地 - ゆいとぴあバスセンター</title>
+  <link rel="stylesheet" href="https://maegata.github.io/YuitopiaBC/sonota/syuten.css">
+</head>
+  <body>
+    <h2>宮園団地</h2>
+    <p>宮古駅から約15分の場所にある終点、宮園団地です。
+    狭小区間の山口団地を過ぎ県道40号線にでて坂を上がると宮園団地に到着します。
+    終点と始発は同じ停留所になっています。
+    宮園団地に到着したバスは発車時間までエンジンを切りバス停で待機します。
+    普通の閑静な住宅街といった感じです。
+    </p>
+    <img src="https://maegata.github.io/YuitopiaBC/photofolder/p8.jpeg">
+    <img src="https://maegata.github.io/YuitopiaBC/photofolder/p9.jpeg">
+  </body>
+</html>
